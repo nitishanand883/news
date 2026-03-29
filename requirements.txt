@@ -1,0 +1,6 @@
+fastapi==0.135.2
+uvicorn[standard]==0.42.0
+requests==2.33.0
+python-dotenv==1.2.2
+python-multipart==0.0.6</content>
+<parameter name="filePath">/home/nitish-anand/python_projects/news/requirements.txt
